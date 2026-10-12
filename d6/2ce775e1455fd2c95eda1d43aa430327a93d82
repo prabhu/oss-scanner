@@ -1,0 +1,19 @@
+projects/cdxgen/project.yaml
+  s_1d1ea01ecd5140::t_46742a83b21c62 1-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "d62ce775e1455fd2c95eda1d43aa430327a93d82",
+  "prompts": {},
+  "sessions": {
+    "s_1d1ea01ecd5140": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4fff614d-79cc-4978-a7b0-2e4743b4ca67",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Prabhu Subramanian <prabhu@appthreat.com>"
+    }
+  }
+}
