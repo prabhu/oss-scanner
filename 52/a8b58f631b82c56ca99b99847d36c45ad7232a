@@ -1,0 +1,19 @@
+projects/cdxgen/project.yaml
+  s_7e95b89f0c700b::t_b219168faea927 7-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "52a8b58f631b82c56ca99b99847d36c45ad7232a",
+  "prompts": {},
+  "sessions": {
+    "s_7e95b89f0c700b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "42f18b65-d77d-4243-8522-34180893d180",
+        "model": "unknown"
+      },
+      "human_author": "Team AppThreat <cloud@appthreat.com>"
+    }
+  }
+}
